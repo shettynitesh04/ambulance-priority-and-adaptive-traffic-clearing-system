@@ -1,0 +1,15 @@
+[
+  {
+    "id": "PRD-5D0411",
+    "taskId": "priority",
+    "algorithm": "lightgbm",
+    "summaryInput": "Sev 9.1/10, SpO2 86%, Dist 7.2km",
+    "predictedOutput": "Critical",
+    "numericPrediction": 91.4,
+    "confidence": 0.8523,
+    "isAnomaly": false,
+    "topShapFeature": "Emergency Severity (1-10)",
+    "createdAt": "2026-12-02T13:25:32.158Z",
+    "createdBy": "viewer-session"
+  }
+]

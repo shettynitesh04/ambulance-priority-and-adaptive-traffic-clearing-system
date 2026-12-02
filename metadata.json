@@ -1,0 +1,6 @@
+{
+  "name": "AegisRoute EMS",
+  "description": "AI-powered ambulance priority prediction, traffic congestion and ETA forecasting, emergency route optimization, and adaptive RL traffic-clearing system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

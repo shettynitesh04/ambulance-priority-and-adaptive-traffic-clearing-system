@@ -1,0 +1,3621 @@
+[
+  {
+    "taskId": "priority",
+    "algorithm": "xgboost",
+    "displayName": "XGBoost Classifier",
+    "isChampion": true,
+    "taskType": "classification",
+    "accuracy": 0.9097,
+    "precision": 0.8923,
+    "recall": 0.8994,
+    "f1Score": 0.8938,
+    "rocAuc": 0.9808,
+    "prAuc": 0.9886,
+    "confusionMatrix": {
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "matrix": [
+        [
+          47,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          25,
+          5,
+          0
+        ],
+        [
+          0,
+          2,
+          22,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          37
+        ]
+      ]
+    },
+    "rocCurve": [
+      {
+        "x": 0,
+        "y": 0.959,
+        "threshold": 0.4
+      },
+      {
+        "x": 0,
+        "y": 0.959,
+        "threshold": 0.45
+      },
+      {
+        "x": 0,
+        "y": 0.959,
+        "threshold": 0.5
+      },
+      {
+        "x": 0,
+        "y": 0.939,
+        "threshold": 0.55
+      },
+      {
+        "x": 0,
+        "y": 0.939,
+        "threshold": 0.6
+      },
+      {
+        "x": 0,
+        "y": 0.918,
+        "threshold": 0.65
+      },
+      {
+        "x": 0,
+        "y": 0.857,
+        "threshold": 0.7
+      },
+      {
+        "x": 0,
+        "y": 0.857,
+        "threshold": 0.75
+      },
+      {
+        "x": 0,
+        "y": 0.816,
+        "threshold": 0.8
+      },
+      {
+        "x": 0,
+        "y": 0.816,
+        "threshold": 0.85
+      },
+      {
+        "x": 0,
+        "y": 0.735,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 1
+      },
+      {
+        "x": 0.011,
+        "y": 0.98,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.011,
+        "y": 0.959,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.011,
+        "y": 0.959,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.011,
+        "y": 0.959,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.021,
+        "y": 0.98,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.053,
+        "y": 0.98,
+        "threshold": 0.1
+      },
+      {
+        "x": 0.368,
+        "y": 0.98,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "threshold": 0
+      }
+    ],
+    "prCurve": [
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 1
+      },
+      {
+        "x": 0.735,
+        "y": 1,
+        "threshold": 0.9
+      },
+      {
+        "x": 0.816,
+        "y": 1,
+        "threshold": 0.8
+      },
+      {
+        "x": 0.816,
+        "y": 1,
+        "threshold": 0.85
+      },
+      {
+        "x": 0.857,
+        "y": 1,
+        "threshold": 0.7
+      },
+      {
+        "x": 0.857,
+        "y": 1,
+        "threshold": 0.75
+      },
+      {
+        "x": 0.918,
+        "y": 1,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.939,
+        "y": 1,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.939,
+        "y": 1,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.959,
+        "y": 0.979,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.959,
+        "y": 0.979,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.959,
+        "y": 0.979,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.959,
+        "y": 1,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.959,
+        "y": 1,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.959,
+        "y": 1,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.98,
+        "y": 0.578,
+        "threshold": 0.05
+      },
+      {
+        "x": 0.98,
+        "y": 0.906,
+        "threshold": 0.1
+      },
+      {
+        "x": 0.98,
+        "y": 0.96,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.98,
+        "y": 0.98,
+        "threshold": 0.2
+      },
+      {
+        "x": 1,
+        "y": 0.34,
+        "threshold": 0
+      }
+    ],
+    "cvMean": 0.8889,
+    "cvStd": 0.0299,
+    "trainSamples": 576,
+    "testSamples": 144,
+    "trainingDurationMs": 1200,
+    "trainedAt": "2026-12-02T13:24:56.840Z",
+    "hyperparameters": {
+      "nEstimators": 28,
+      "learningRate": 0.16,
+      "maxDepth": 4,
+      "regLambda": 1.2
+    },
+    "featureImportances": [
+      {
+        "feature": "severityScore",
+        "label": "Emergency Severity (1-10)",
+        "importance": 0.4699
+      },
+      {
+        "feature": "spo2",
+        "label": "Blood Oxygen SpO2 (%)",
+        "importance": 0.4192
+      },
+      {
+        "feature": "systolicBp",
+        "label": "Systolic BP (mmHg)",
+        "importance": 0.0326
+      },
+      {
+        "feature": "patientAge",
+        "label": "Patient Age (yrs)",
+        "importance": 0.0253
+      },
+      {
+        "feature": "trafficDensity",
+        "label": "Traffic Density (0-1)",
+        "importance": 0.0209
+      },
+      {
+        "feature": "distanceKm",
+        "label": "Hospital Distance (km)",
+        "importance": 0.0141
+      },
+      {
+        "feature": "heartRate",
+        "label": "Heart Rate (bpm)",
+        "importance": 0.0064
+      },
+      {
+        "feature": "signalCount",
+        "label": "Traffic Signals (#)",
+        "importance": 0.0059
+      },
+      {
+        "feature": "hourOfDay",
+        "label": "Hour of Day (0-23)",
+        "importance": 0.0032
+      },
+      {
+        "feature": "roadCondition",
+        "label": "Road Condition (0-2)",
+        "importance": 0.0021
+      },
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0.0005
+      }
+    ]
+  },
+  {
+    "taskId": "priority",
+    "algorithm": "catboost",
+    "displayName": "CatBoost Classifier",
+    "isChampion": false,
+    "taskType": "classification",
+    "accuracy": 0.9028,
+    "precision": 0.8852,
+    "recall": 0.8909,
+    "f1Score": 0.8861,
+    "rocAuc": 0.982,
+    "prAuc": 0.9792,
+    "confusionMatrix": {
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "matrix": [
+        [
+          46,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          27,
+          3,
+          0
+        ],
+        [
+          0,
+          5,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          37
+        ]
+      ]
+    },
+    "rocCurve": [
+      {
+        "x": 0,
+        "y": 0.939,
+        "threshold": 0.2
+      },
+      {
+        "x": 0,
+        "y": 0.939,
+        "threshold": 0.25
+      },
+      {
+        "x": 0,
+        "y": 0.939,
+        "threshold": 0.3
+      },
+      {
+        "x": 0,
+        "y": 0.939,
+        "threshold": 0.35
+      },
+      {
+        "x": 0,
+        "y": 0.939,
+        "threshold": 0.4
+      },
+      {
+        "x": 0,
+        "y": 0.939,
+        "threshold": 0.45
+      },
+      {
+        "x": 0,
+        "y": 0.939,
+        "threshold": 0.5
+      },
+      {
+        "x": 0,
+        "y": 0.939,
+        "threshold": 0.55
+      },
+      {
+        "x": 0,
+        "y": 0.939,
+        "threshold": 0.6
+      },
+      {
+        "x": 0,
+        "y": 0.918,
+        "threshold": 0.65
+      },
+      {
+        "x": 0,
+        "y": 0.878,
+        "threshold": 0.7
+      },
+      {
+        "x": 0,
+        "y": 0.816,
+        "threshold": 0.75
+      },
+      {
+        "x": 0,
+        "y": 0.816,
+        "threshold": 0.8
+      },
+      {
+        "x": 0,
+        "y": 0.755,
+        "threshold": 0.85
+      },
+      {
+        "x": 0,
+        "y": 0.735,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 1
+      },
+      {
+        "x": 0.011,
+        "y": 0.939,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.032,
+        "y": 0.939,
+        "threshold": 0.1
+      },
+      {
+        "x": 0.389,
+        "y": 1,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "threshold": 0
+      }
+    ],
+    "prCurve": [
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 1
+      },
+      {
+        "x": 0.735,
+        "y": 1,
+        "threshold": 0.9
+      },
+      {
+        "x": 0.755,
+        "y": 1,
+        "threshold": 0.85
+      },
+      {
+        "x": 0.816,
+        "y": 1,
+        "threshold": 0.75
+      },
+      {
+        "x": 0.816,
+        "y": 1,
+        "threshold": 0.8
+      },
+      {
+        "x": 0.878,
+        "y": 1,
+        "threshold": 0.7
+      },
+      {
+        "x": 0.918,
+        "y": 1,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.939,
+        "y": 0.939,
+        "threshold": 0.1
+      },
+      {
+        "x": 0.939,
+        "y": 0.979,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.939,
+        "y": 1,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.939,
+        "y": 1,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.939,
+        "y": 1,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.939,
+        "y": 1,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.939,
+        "y": 1,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.939,
+        "y": 1,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.939,
+        "y": 1,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.939,
+        "y": 1,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.939,
+        "y": 1,
+        "threshold": 0.6
+      },
+      {
+        "x": 1,
+        "y": 0.34,
+        "threshold": 0
+      },
+      {
+        "x": 1,
+        "y": 0.57,
+        "threshold": 0.05
+      }
+    ],
+    "cvMean": 0.8646,
+    "cvStd": 0.0262,
+    "trainSamples": 576,
+    "testSamples": 144,
+    "trainingDurationMs": 865,
+    "trainedAt": "2026-12-02T13:24:58.736Z",
+    "hyperparameters": {
+      "nEstimators": 26,
+      "learningRate": 0.17,
+      "maxDepth": 4,
+      "l2LeafReg": 1.5
+    },
+    "featureImportances": [
+      {
+        "feature": "severityScore",
+        "label": "Emergency Severity (1-10)",
+        "importance": 0.7832
+      },
+      {
+        "feature": "spo2",
+        "label": "Blood Oxygen SpO2 (%)",
+        "importance": 0.124
+      },
+      {
+        "feature": "patientAge",
+        "label": "Patient Age (yrs)",
+        "importance": 0.0233
+      },
+      {
+        "feature": "systolicBp",
+        "label": "Systolic BP (mmHg)",
+        "importance": 0.0212
+      },
+      {
+        "feature": "trafficDensity",
+        "label": "Traffic Density (0-1)",
+        "importance": 0.0198
+      },
+      {
+        "feature": "distanceKm",
+        "label": "Hospital Distance (km)",
+        "importance": 0.0134
+      },
+      {
+        "feature": "heartRate",
+        "label": "Heart Rate (bpm)",
+        "importance": 0.012
+      },
+      {
+        "feature": "roadCondition",
+        "label": "Road Condition (0-2)",
+        "importance": 0.0012
+      },
+      {
+        "feature": "signalCount",
+        "label": "Traffic Signals (#)",
+        "importance": 0.001
+      },
+      {
+        "feature": "hourOfDay",
+        "label": "Hour of Day (0-23)",
+        "importance": 0.0008
+      },
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0.0001
+      }
+    ]
+  },
+  {
+    "taskId": "priority",
+    "algorithm": "lightgbm",
+    "displayName": "LightGBM Classifier",
+    "isChampion": false,
+    "taskType": "classification",
+    "accuracy": 0.8958,
+    "precision": 0.8785,
+    "recall": 0.8805,
+    "f1Score": 0.8792,
+    "rocAuc": 0.9889,
+    "prAuc": 0.9866,
+    "confusionMatrix": {
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "matrix": [
+        [
+          46,
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          25,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          20,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          38
+        ]
+      ]
+    },
+    "rocCurve": [
+      {
+        "x": 0,
+        "y": 0.837,
+        "threshold": 0.75
+      },
+      {
+        "x": 0,
+        "y": 0.837,
+        "threshold": 0.8
+      },
+      {
+        "x": 0,
+        "y": 0.816,
+        "threshold": 0.85
+      },
+      {
+        "x": 0,
+        "y": 0.755,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 1
+      },
+      {
+        "x": 0.011,
+        "y": 0.939,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.011,
+        "y": 0.939,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.011,
+        "y": 0.898,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.011,
+        "y": 0.898,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.011,
+        "y": 0.898,
+        "threshold": 0.7
+      },
+      {
+        "x": 0.021,
+        "y": 0.939,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.021,
+        "y": 0.939,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.021,
+        "y": 0.939,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.021,
+        "y": 0.939,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.032,
+        "y": 0.939,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.032,
+        "y": 0.939,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.042,
+        "y": 0.959,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.074,
+        "y": 0.98,
+        "threshold": 0.1
+      },
+      {
+        "x": 0.305,
+        "y": 1,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "threshold": 0
+      }
+    ],
+    "prCurve": [
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 1
+      },
+      {
+        "x": 0.755,
+        "y": 1,
+        "threshold": 0.9
+      },
+      {
+        "x": 0.816,
+        "y": 1,
+        "threshold": 0.85
+      },
+      {
+        "x": 0.837,
+        "y": 1,
+        "threshold": 0.75
+      },
+      {
+        "x": 0.837,
+        "y": 1,
+        "threshold": 0.8
+      },
+      {
+        "x": 0.898,
+        "y": 0.978,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.898,
+        "y": 0.978,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.898,
+        "y": 0.978,
+        "threshold": 0.7
+      },
+      {
+        "x": 0.939,
+        "y": 0.939,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.939,
+        "y": 0.939,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.939,
+        "y": 0.958,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.939,
+        "y": 0.958,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.939,
+        "y": 0.958,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.939,
+        "y": 0.958,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.939,
+        "y": 0.979,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.939,
+        "y": 0.979,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.959,
+        "y": 0.922,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.98,
+        "y": 0.873,
+        "threshold": 0.1
+      },
+      {
+        "x": 1,
+        "y": 0.34,
+        "threshold": 0
+      },
+      {
+        "x": 1,
+        "y": 0.628,
+        "threshold": 0.05
+      }
+    ],
+    "cvMean": 0.8663,
+    "cvStd": 0.0342,
+    "trainSamples": 576,
+    "testSamples": 144,
+    "trainingDurationMs": 1030,
+    "trainedAt": "2026-12-02T13:24:57.871Z",
+    "hyperparameters": {
+      "nEstimators": 30,
+      "learningRate": 0.15,
+      "maxDepth": 4,
+      "numBins": 16
+    },
+    "featureImportances": [
+      {
+        "feature": "severityScore",
+        "label": "Emergency Severity (1-10)",
+        "importance": 0.7673
+      },
+      {
+        "feature": "spo2",
+        "label": "Blood Oxygen SpO2 (%)",
+        "importance": 0.1264
+      },
+      {
+        "feature": "patientAge",
+        "label": "Patient Age (yrs)",
+        "importance": 0.0227
+      },
+      {
+        "feature": "systolicBp",
+        "label": "Systolic BP (mmHg)",
+        "importance": 0.0217
+      },
+      {
+        "feature": "distanceKm",
+        "label": "Hospital Distance (km)",
+        "importance": 0.0217
+      },
+      {
+        "feature": "trafficDensity",
+        "label": "Traffic Density (0-1)",
+        "importance": 0.0161
+      },
+      {
+        "feature": "signalCount",
+        "label": "Traffic Signals (#)",
+        "importance": 0.0091
+      },
+      {
+        "feature": "heartRate",
+        "label": "Heart Rate (bpm)",
+        "importance": 0.0085
+      },
+      {
+        "feature": "hourOfDay",
+        "label": "Hour of Day (0-23)",
+        "importance": 0.0053
+      },
+      {
+        "feature": "roadCondition",
+        "label": "Road Condition (0-2)",
+        "importance": 0.0012
+      },
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0
+      }
+    ]
+  },
+  {
+    "taskId": "priority",
+    "algorithm": "random_forest",
+    "displayName": "Random Forest Classifier",
+    "isChampion": false,
+    "taskType": "classification",
+    "accuracy": 0.8958,
+    "precision": 0.8713,
+    "recall": 0.8707,
+    "f1Score": 0.8707,
+    "rocAuc": 0.9944,
+    "prAuc": 0.7469,
+    "confusionMatrix": {
+      "labels": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "matrix": [
+        [
+          48,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          25,
+          4,
+          0
+        ],
+        [
+          0,
+          6,
+          18,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          38
+        ]
+      ]
+    },
+    "rocCurve": [
+      {
+        "x": 0,
+        "y": 0.959,
+        "threshold": 0.5
+      },
+      {
+        "x": 0,
+        "y": 0.878,
+        "threshold": 0.55
+      },
+      {
+        "x": 0,
+        "y": 0.878,
+        "threshold": 0.6
+      },
+      {
+        "x": 0,
+        "y": 0.857,
+        "threshold": 0.65
+      },
+      {
+        "x": 0,
+        "y": 0.816,
+        "threshold": 0.7
+      },
+      {
+        "x": 0,
+        "y": 0.816,
+        "threshold": 0.75
+      },
+      {
+        "x": 0,
+        "y": 0.796,
+        "threshold": 0.8
+      },
+      {
+        "x": 0,
+        "y": 0.796,
+        "threshold": 0.85
+      },
+      {
+        "x": 0,
+        "y": 0.735,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 0.673,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 0.245,
+        "threshold": 1
+      },
+      {
+        "x": 0.011,
+        "y": 0.98,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.021,
+        "y": 0.98,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.032,
+        "y": 0.98,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.042,
+        "y": 0.98,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.042,
+        "y": 0.98,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.074,
+        "y": 0.98,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.084,
+        "y": 1,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.105,
+        "y": 1,
+        "threshold": 0.1
+      },
+      {
+        "x": 0.263,
+        "y": 1,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "threshold": 0
+      }
+    ],
+    "prCurve": [
+      {
+        "x": 0.245,
+        "y": 1,
+        "threshold": 1
+      },
+      {
+        "x": 0.673,
+        "y": 1,
+        "threshold": 0.95
+      },
+      {
+        "x": 0.735,
+        "y": 1,
+        "threshold": 0.9
+      },
+      {
+        "x": 0.796,
+        "y": 1,
+        "threshold": 0.8
+      },
+      {
+        "x": 0.796,
+        "y": 1,
+        "threshold": 0.85
+      },
+      {
+        "x": 0.816,
+        "y": 1,
+        "threshold": 0.7
+      },
+      {
+        "x": 0.816,
+        "y": 1,
+        "threshold": 0.75
+      },
+      {
+        "x": 0.857,
+        "y": 1,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.878,
+        "y": 1,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.878,
+        "y": 1,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.959,
+        "y": 1,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.98,
+        "y": 0.873,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.98,
+        "y": 0.923,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.98,
+        "y": 0.923,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.98,
+        "y": 0.941,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.98,
+        "y": 0.96,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.98,
+        "y": 0.98,
+        "threshold": 0.45
+      },
+      {
+        "x": 1,
+        "y": 0.34,
+        "threshold": 0
+      },
+      {
+        "x": 1,
+        "y": 0.662,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 0.831,
+        "threshold": 0.1
+      },
+      {
+        "x": 1,
+        "y": 0.86,
+        "threshold": 0.15
+      }
+    ],
+    "cvMean": 0.8906,
+    "cvStd": 0.0296,
+    "trainSamples": 576,
+    "testSamples": 144,
+    "trainingDurationMs": 277,
+    "trainedAt": "2026-12-02T13:24:55.640Z",
+    "hyperparameters": {
+      "nEstimators": 24,
+      "maxDepth": 6
+    },
+    "featureImportances": [
+      {
+        "feature": "severityScore",
+        "label": "Emergency Severity (1-10)",
+        "importance": 0.326
+      },
+      {
+        "feature": "spo2",
+        "label": "Blood Oxygen SpO2 (%)",
+        "importance": 0.3108
+      },
+      {
+        "feature": "systolicBp",
+        "label": "Systolic BP (mmHg)",
+        "importance": 0.1372
+      },
+      {
+        "feature": "heartRate",
+        "label": "Heart Rate (bpm)",
+        "importance": 0.1134
+      },
+      {
+        "feature": "patientAge",
+        "label": "Patient Age (yrs)",
+        "importance": 0.0242
+      },
+      {
+        "feature": "distanceKm",
+        "label": "Hospital Distance (km)",
+        "importance": 0.0238
+      },
+      {
+        "feature": "signalCount",
+        "label": "Traffic Signals (#)",
+        "importance": 0.0203
+      },
+      {
+        "feature": "hourOfDay",
+        "label": "Hour of Day (0-23)",
+        "importance": 0.0171
+      },
+      {
+        "feature": "trafficDensity",
+        "label": "Traffic Density (0-1)",
+        "importance": 0.0166
+      },
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0.0058
+      },
+      {
+        "feature": "roadCondition",
+        "label": "Road Condition (0-2)",
+        "importance": 0.0048
+      }
+    ]
+  },
+  {
+    "taskId": "congestion",
+    "algorithm": "xgboost",
+    "displayName": "XGBoost Classifier",
+    "isChampion": true,
+    "taskType": "classification",
+    "accuracy": 0.9297,
+    "precision": 0.9563,
+    "recall": 0.918,
+    "f1Score": 0.9346,
+    "rocAuc": 0.9202,
+    "prAuc": 0.9257,
+    "confusionMatrix": {
+      "labels": [
+        "Low",
+        "Moderate",
+        "High",
+        "Severe"
+      ],
+      "matrix": [
+        [
+          13,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          78,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          26,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "rocCurve": [
+      {
+        "x": 0,
+        "y": 0.875,
+        "threshold": 0.3
+      },
+      {
+        "x": 0,
+        "y": 0.813,
+        "threshold": 0.35
+      },
+      {
+        "x": 0,
+        "y": 0.813,
+        "threshold": 0.4
+      },
+      {
+        "x": 0,
+        "y": 0.75,
+        "threshold": 0.45
+      },
+      {
+        "x": 0,
+        "y": 0.75,
+        "threshold": 0.5
+      },
+      {
+        "x": 0,
+        "y": 0.75,
+        "threshold": 0.55
+      },
+      {
+        "x": 0,
+        "y": 0.75,
+        "threshold": 0.6
+      },
+      {
+        "x": 0,
+        "y": 0.75,
+        "threshold": 0.65
+      },
+      {
+        "x": 0,
+        "y": 0.75,
+        "threshold": 0.7
+      },
+      {
+        "x": 0,
+        "y": 0.75,
+        "threshold": 0.75
+      },
+      {
+        "x": 0,
+        "y": 0.688,
+        "threshold": 0.8
+      },
+      {
+        "x": 0,
+        "y": 0.625,
+        "threshold": 0.85
+      },
+      {
+        "x": 0,
+        "y": 0.125,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 1
+      },
+      {
+        "x": 0.009,
+        "y": 0.875,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.027,
+        "y": 0.875,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.045,
+        "y": 0.875,
+        "threshold": 0.1
+      },
+      {
+        "x": 0.045,
+        "y": 0.875,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.214,
+        "y": 0.875,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "threshold": 0
+      }
+    ],
+    "prCurve": [
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 1
+      },
+      {
+        "x": 0.125,
+        "y": 1,
+        "threshold": 0.9
+      },
+      {
+        "x": 0.625,
+        "y": 1,
+        "threshold": 0.85
+      },
+      {
+        "x": 0.688,
+        "y": 1,
+        "threshold": 0.8
+      },
+      {
+        "x": 0.75,
+        "y": 1,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.75,
+        "y": 1,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.75,
+        "y": 1,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.75,
+        "y": 1,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.75,
+        "y": 1,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.75,
+        "y": 1,
+        "threshold": 0.7
+      },
+      {
+        "x": 0.75,
+        "y": 1,
+        "threshold": 0.75
+      },
+      {
+        "x": 0.813,
+        "y": 1,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.813,
+        "y": 1,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.875,
+        "y": 0.368,
+        "threshold": 0.05
+      },
+      {
+        "x": 0.875,
+        "y": 0.737,
+        "threshold": 0.1
+      },
+      {
+        "x": 0.875,
+        "y": 0.737,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.875,
+        "y": 0.824,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.875,
+        "y": 0.933,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.875,
+        "y": 1,
+        "threshold": 0.3
+      },
+      {
+        "x": 1,
+        "y": 0.125,
+        "threshold": 0
+      }
+    ],
+    "cvMean": 0.8965,
+    "cvStd": 0.0243,
+    "trainSamples": 512,
+    "testSamples": 128,
+    "trainingDurationMs": 547,
+    "trainedAt": "2026-12-02T13:24:59.745Z",
+    "hyperparameters": {
+      "nEstimators": 26,
+      "learningRate": 0.16,
+      "maxDepth": 4
+    },
+    "featureImportances": [
+      {
+        "feature": "vehicleDensity",
+        "label": "Vehicle Density (0-1)",
+        "importance": 0.5639
+      },
+      {
+        "feature": "avgSpeedKmh",
+        "label": "Average Speed (km/h)",
+        "importance": 0.278
+      },
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0.069
+      },
+      {
+        "feature": "incidentNearby",
+        "label": "Incident Nearby (0/1)",
+        "importance": 0.0466
+      },
+      {
+        "feature": "lagCongestion2",
+        "label": "Lag t-30m Congestion",
+        "importance": 0.0292
+      },
+      {
+        "feature": "lagCongestion1",
+        "label": "Lag t-15m Congestion",
+        "importance": 0.011
+      },
+      {
+        "feature": "hourOfDay",
+        "label": "Hour of Day (0-23)",
+        "importance": 0.0021
+      },
+      {
+        "feature": "dayOfWeek",
+        "label": "Day of Week (0-6)",
+        "importance": 0.0003
+      }
+    ]
+  },
+  {
+    "taskId": "congestion",
+    "algorithm": "random_forest",
+    "displayName": "Random Forest Classifier",
+    "isChampion": false,
+    "taskType": "classification",
+    "accuracy": 0.9063,
+    "precision": 0.9432,
+    "recall": 0.8866,
+    "f1Score": 0.9106,
+    "rocAuc": 0.9874,
+    "prAuc": 0.9449,
+    "confusionMatrix": {
+      "labels": [
+        "Low",
+        "Moderate",
+        "High",
+        "Severe"
+      ],
+      "matrix": [
+        [
+          13,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          79,
+          1,
+          0
+        ],
+        [
+          0,
+          7,
+          22,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "rocCurve": [
+      {
+        "x": 0,
+        "y": 0.75,
+        "threshold": 0.55
+      },
+      {
+        "x": 0,
+        "y": 0.75,
+        "threshold": 0.6
+      },
+      {
+        "x": 0,
+        "y": 0.688,
+        "threshold": 0.65
+      },
+      {
+        "x": 0,
+        "y": 0.625,
+        "threshold": 0.7
+      },
+      {
+        "x": 0,
+        "y": 0.625,
+        "threshold": 0.75
+      },
+      {
+        "x": 0,
+        "y": 0.625,
+        "threshold": 0.8
+      },
+      {
+        "x": 0,
+        "y": 0.625,
+        "threshold": 0.85
+      },
+      {
+        "x": 0,
+        "y": 0.5,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 0.375,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 1
+      },
+      {
+        "x": 0.009,
+        "y": 0.875,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.009,
+        "y": 0.813,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.018,
+        "y": 0.875,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.018,
+        "y": 0.875,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.018,
+        "y": 0.875,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.018,
+        "y": 0.875,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.036,
+        "y": 0.938,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.071,
+        "y": 0.938,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.143,
+        "y": 1,
+        "threshold": 0.1
+      },
+      {
+        "x": 0.232,
+        "y": 1,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "threshold": 0
+      }
+    ],
+    "prCurve": [
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 1
+      },
+      {
+        "x": 0.375,
+        "y": 1,
+        "threshold": 0.95
+      },
+      {
+        "x": 0.5,
+        "y": 1,
+        "threshold": 0.9
+      },
+      {
+        "x": 0.625,
+        "y": 1,
+        "threshold": 0.7
+      },
+      {
+        "x": 0.625,
+        "y": 1,
+        "threshold": 0.75
+      },
+      {
+        "x": 0.625,
+        "y": 1,
+        "threshold": 0.8
+      },
+      {
+        "x": 0.625,
+        "y": 1,
+        "threshold": 0.85
+      },
+      {
+        "x": 0.688,
+        "y": 1,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.75,
+        "y": 1,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.75,
+        "y": 1,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.813,
+        "y": 0.929,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.875,
+        "y": 0.875,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.875,
+        "y": 0.875,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.875,
+        "y": 0.875,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.875,
+        "y": 0.875,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.875,
+        "y": 0.933,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.938,
+        "y": 0.652,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.938,
+        "y": 0.789,
+        "threshold": 0.2
+      },
+      {
+        "x": 1,
+        "y": 0.125,
+        "threshold": 0
+      },
+      {
+        "x": 1,
+        "y": 0.381,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 0.5,
+        "threshold": 0.1
+      }
+    ],
+    "cvMean": 0.8984,
+    "cvStd": 0.0287,
+    "trainSamples": 512,
+    "testSamples": 128,
+    "trainingDurationMs": 101,
+    "trainedAt": "2026-12-02T13:24:59.197Z",
+    "hyperparameters": {
+      "nEstimators": 22,
+      "maxDepth": 6
+    },
+    "featureImportances": [
+      {
+        "feature": "vehicleDensity",
+        "label": "Vehicle Density (0-1)",
+        "importance": 0.5208
+      },
+      {
+        "feature": "avgSpeedKmh",
+        "label": "Average Speed (km/h)",
+        "importance": 0.2148
+      },
+      {
+        "feature": "lagCongestion1",
+        "label": "Lag t-15m Congestion",
+        "importance": 0.0762
+      },
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0.0649
+      },
+      {
+        "feature": "incidentNearby",
+        "label": "Incident Nearby (0/1)",
+        "importance": 0.0643
+      },
+      {
+        "feature": "lagCongestion2",
+        "label": "Lag t-30m Congestion",
+        "importance": 0.0345
+      },
+      {
+        "feature": "hourOfDay",
+        "label": "Hour of Day (0-23)",
+        "importance": 0.0226
+      },
+      {
+        "feature": "dayOfWeek",
+        "label": "Day of Week (0-6)",
+        "importance": 0.0019
+      }
+    ]
+  },
+  {
+    "taskId": "congestion",
+    "algorithm": "lstm",
+    "displayName": "LSTM Sequence Classifier",
+    "isChampion": false,
+    "taskType": "classification",
+    "accuracy": 0.8516,
+    "precision": 0.6505,
+    "recall": 0.5935,
+    "f1Score": 0.6125,
+    "rocAuc": 0.986,
+    "prAuc": 0.9354,
+    "confusionMatrix": {
+      "labels": [
+        "Low",
+        "Moderate",
+        "High",
+        "Severe"
+      ],
+      "matrix": [
+        [
+          13,
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          79,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    "rocCurve": [
+      {
+        "x": 0,
+        "y": 0.813,
+        "threshold": 0.6
+      },
+      {
+        "x": 0,
+        "y": 0.75,
+        "threshold": 0.65
+      },
+      {
+        "x": 0,
+        "y": 0.688,
+        "threshold": 0.7
+      },
+      {
+        "x": 0,
+        "y": 0.625,
+        "threshold": 0.75
+      },
+      {
+        "x": 0,
+        "y": 0.625,
+        "threshold": 0.8
+      },
+      {
+        "x": 0,
+        "y": 0.625,
+        "threshold": 0.85
+      },
+      {
+        "x": 0,
+        "y": 0.563,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 0.25,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 1
+      },
+      {
+        "x": 0.009,
+        "y": 0.813,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.018,
+        "y": 0.813,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.027,
+        "y": 0.813,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.027,
+        "y": 0.813,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.036,
+        "y": 0.813,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.045,
+        "y": 0.813,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.054,
+        "y": 0.938,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.063,
+        "y": 0.938,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.071,
+        "y": 1,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.107,
+        "y": 1,
+        "threshold": 0.1
+      },
+      {
+        "x": 0.143,
+        "y": 1,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "threshold": 0
+      }
+    ],
+    "prCurve": [
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 1
+      },
+      {
+        "x": 0.25,
+        "y": 1,
+        "threshold": 0.95
+      },
+      {
+        "x": 0.563,
+        "y": 1,
+        "threshold": 0.9
+      },
+      {
+        "x": 0.625,
+        "y": 1,
+        "threshold": 0.75
+      },
+      {
+        "x": 0.625,
+        "y": 1,
+        "threshold": 0.8
+      },
+      {
+        "x": 0.625,
+        "y": 1,
+        "threshold": 0.85
+      },
+      {
+        "x": 0.688,
+        "y": 1,
+        "threshold": 0.7
+      },
+      {
+        "x": 0.75,
+        "y": 1,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.813,
+        "y": 0.722,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.813,
+        "y": 0.765,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.813,
+        "y": 0.813,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.813,
+        "y": 0.813,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.813,
+        "y": 0.867,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.813,
+        "y": 0.929,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.813,
+        "y": 1,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.938,
+        "y": 0.682,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.938,
+        "y": 0.714,
+        "threshold": 0.25
+      },
+      {
+        "x": 1,
+        "y": 0.125,
+        "threshold": 0
+      },
+      {
+        "x": 1,
+        "y": 0.5,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 0.571,
+        "threshold": 0.1
+      },
+      {
+        "x": 1,
+        "y": 0.667,
+        "threshold": 0.15
+      }
+    ],
+    "cvMean": 0.8086,
+    "cvStd": 0.0721,
+    "trainSamples": 512,
+    "testSamples": 128,
+    "trainingDurationMs": 455,
+    "trainedAt": "2026-12-02T13:25:00.201Z",
+    "hyperparameters": {
+      "hiddenUnits": 12,
+      "epochs": 65,
+      "learningRate": 0.045
+    },
+    "featureImportances": [
+      {
+        "feature": "vehicleDensity",
+        "label": "Vehicle Density (0-1)",
+        "importance": 0.2588
+      },
+      {
+        "feature": "incidentNearby",
+        "label": "Incident Nearby (0/1)",
+        "importance": 0.1636
+      },
+      {
+        "feature": "lagCongestion2",
+        "label": "Lag t-30m Congestion",
+        "importance": 0.1593
+      },
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0.1101
+      },
+      {
+        "feature": "lagCongestion1",
+        "label": "Lag t-15m Congestion",
+        "importance": 0.0942
+      },
+      {
+        "feature": "hourOfDay",
+        "label": "Hour of Day (0-23)",
+        "importance": 0.0751
+      },
+      {
+        "feature": "dayOfWeek",
+        "label": "Day of Week (0-6)",
+        "importance": 0.0727
+      },
+      {
+        "feature": "avgSpeedKmh",
+        "label": "Average Speed (km/h)",
+        "importance": 0.0663
+      }
+    ]
+  },
+  {
+    "taskId": "congestion",
+    "algorithm": "gru",
+    "displayName": "GRU Sequence Classifier",
+    "isChampion": false,
+    "taskType": "classification",
+    "accuracy": 0.8359,
+    "precision": 0.6204,
+    "recall": 0.5999,
+    "f1Score": 0.6029,
+    "rocAuc": 0.9848,
+    "prAuc": 0.936,
+    "confusionMatrix": {
+      "labels": [
+        "Low",
+        "Moderate",
+        "High",
+        "Severe"
+      ],
+      "matrix": [
+        [
+          14,
+          2,
+          0,
+          0
+        ],
+        [
+          4,
+          76,
+          1,
+          0
+        ],
+        [
+          0,
+          11,
+          17,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    "rocCurve": [
+      {
+        "x": 0,
+        "y": 0.875,
+        "threshold": 0.75
+      },
+      {
+        "x": 0,
+        "y": 0.813,
+        "threshold": 0.8
+      },
+      {
+        "x": 0,
+        "y": 0.813,
+        "threshold": 0.85
+      },
+      {
+        "x": 0,
+        "y": 0.75,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 0.5,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 1
+      },
+      {
+        "x": 0.018,
+        "y": 0.875,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.018,
+        "y": 0.875,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.018,
+        "y": 0.875,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.018,
+        "y": 0.875,
+        "threshold": 0.7
+      },
+      {
+        "x": 0.036,
+        "y": 0.875,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.036,
+        "y": 0.875,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.045,
+        "y": 0.875,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.045,
+        "y": 0.875,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.054,
+        "y": 0.875,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.063,
+        "y": 1,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.08,
+        "y": 1,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.107,
+        "y": 1,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.116,
+        "y": 1,
+        "threshold": 0.1
+      },
+      {
+        "x": 0.161,
+        "y": 1,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "threshold": 0
+      }
+    ],
+    "prCurve": [
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 1
+      },
+      {
+        "x": 0.5,
+        "y": 1,
+        "threshold": 0.95
+      },
+      {
+        "x": 0.75,
+        "y": 1,
+        "threshold": 0.9
+      },
+      {
+        "x": 0.813,
+        "y": 1,
+        "threshold": 0.8
+      },
+      {
+        "x": 0.813,
+        "y": 1,
+        "threshold": 0.85
+      },
+      {
+        "x": 0.875,
+        "y": 0.7,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.875,
+        "y": 0.737,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.875,
+        "y": 0.737,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.875,
+        "y": 0.778,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.875,
+        "y": 0.778,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.875,
+        "y": 0.875,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.875,
+        "y": 0.875,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.875,
+        "y": 0.875,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.875,
+        "y": 0.875,
+        "threshold": 0.7
+      },
+      {
+        "x": 0.875,
+        "y": 1,
+        "threshold": 0.75
+      },
+      {
+        "x": 1,
+        "y": 0.125,
+        "threshold": 0
+      },
+      {
+        "x": 1,
+        "y": 0.471,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 0.552,
+        "threshold": 0.1
+      },
+      {
+        "x": 1,
+        "y": 0.571,
+        "threshold": 0.15
+      },
+      {
+        "x": 1,
+        "y": 0.64,
+        "threshold": 0.2
+      },
+      {
+        "x": 1,
+        "y": 0.696,
+        "threshold": 0.25
+      }
+    ],
+    "cvMean": 0.8125,
+    "cvStd": 0.0731,
+    "trainSamples": 512,
+    "testSamples": 128,
+    "trainingDurationMs": 287,
+    "trainedAt": "2026-12-02T13:25:00.488Z",
+    "hyperparameters": {
+      "hiddenUnits": 12,
+      "epochs": 65,
+      "learningRate": 0.045
+    },
+    "featureImportances": [
+      {
+        "feature": "vehicleDensity",
+        "label": "Vehicle Density (0-1)",
+        "importance": 0.2985
+      },
+      {
+        "feature": "incidentNearby",
+        "label": "Incident Nearby (0/1)",
+        "importance": 0.145
+      },
+      {
+        "feature": "lagCongestion2",
+        "label": "Lag t-30m Congestion",
+        "importance": 0.1199
+      },
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0.1141
+      },
+      {
+        "feature": "hourOfDay",
+        "label": "Hour of Day (0-23)",
+        "importance": 0.0879
+      },
+      {
+        "feature": "dayOfWeek",
+        "label": "Day of Week (0-6)",
+        "importance": 0.0865
+      },
+      {
+        "feature": "lagCongestion1",
+        "label": "Lag t-15m Congestion",
+        "importance": 0.0764
+      },
+      {
+        "feature": "avgSpeedKmh",
+        "label": "Average Speed (km/h)",
+        "importance": 0.0719
+      }
+    ]
+  },
+  {
+    "taskId": "eta",
+    "algorithm": "xgboost",
+    "displayName": "XGBoost Regressor",
+    "isChampion": true,
+    "taskType": "regression",
+    "rmse": 1.227,
+    "mae": 0.877,
+    "r2": 0.9902,
+    "cvMean": 1.327,
+    "cvStd": 0.077,
+    "trainSamples": 576,
+    "testSamples": 144,
+    "trainingDurationMs": 151,
+    "trainedAt": "2026-12-02T13:25:00.640Z",
+    "hyperparameters": {
+      "nEstimators": 30,
+      "learningRate": 0.14,
+      "maxDepth": 4,
+      "regLambda": 1
+    },
+    "featureImportances": [
+      {
+        "feature": "distanceKm",
+        "label": "Route Distance (km)",
+        "importance": 0.6172
+      },
+      {
+        "feature": "signalCount",
+        "label": "Traffic Signals (#)",
+        "importance": 0.2134
+      },
+      {
+        "feature": "avgSpeedKmh",
+        "label": "Corridor Speed (km/h)",
+        "importance": 0.1318
+      },
+      {
+        "feature": "trafficDensity",
+        "label": "Congestion Index (0-1)",
+        "importance": 0.0363
+      },
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0.0012
+      },
+      {
+        "feature": "roadCondition",
+        "label": "Road Condition (0-2)",
+        "importance": 0.0001
+      },
+      {
+        "feature": "priorityWeight",
+        "label": "Priority Weight (1-4)",
+        "importance": 0
+      }
+    ]
+  },
+  {
+    "taskId": "eta",
+    "algorithm": "random_forest",
+    "displayName": "Random Forest Regressor",
+    "isChampion": false,
+    "taskType": "regression",
+    "rmse": 1.666,
+    "mae": 1.142,
+    "r2": 0.9819,
+    "cvMean": 1.558,
+    "cvStd": 0.131,
+    "trainSamples": 576,
+    "testSamples": 144,
+    "trainingDurationMs": 112,
+    "trainedAt": "2026-12-02T13:25:00.752Z",
+    "hyperparameters": {
+      "nEstimators": 24,
+      "maxDepth": 6
+    },
+    "featureImportances": [
+      {
+        "feature": "distanceKm",
+        "label": "Route Distance (km)",
+        "importance": 0.5244
+      },
+      {
+        "feature": "signalCount",
+        "label": "Traffic Signals (#)",
+        "importance": 0.3105
+      },
+      {
+        "feature": "trafficDensity",
+        "label": "Congestion Index (0-1)",
+        "importance": 0.0793
+      },
+      {
+        "feature": "avgSpeedKmh",
+        "label": "Corridor Speed (km/h)",
+        "importance": 0.0766
+      },
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0.0066
+      },
+      {
+        "feature": "roadCondition",
+        "label": "Road Condition (0-2)",
+        "importance": 0.0016
+      },
+      {
+        "feature": "priorityWeight",
+        "label": "Priority Weight (1-4)",
+        "importance": 0.001
+      }
+    ]
+  },
+  {
+    "taskId": "eta",
+    "algorithm": "lstm",
+    "displayName": "LSTM Sequence Regressor",
+    "isChampion": false,
+    "taskType": "regression",
+    "rmse": 6.699,
+    "mae": 5.456,
+    "r2": 0.7081,
+    "cvMean": 6.686,
+    "cvStd": 0.292,
+    "trainSamples": 576,
+    "testSamples": 144,
+    "trainingDurationMs": 223,
+    "trainedAt": "2026-12-02T13:25:00.976Z",
+    "hyperparameters": {
+      "hiddenUnits": 12,
+      "epochs": 65,
+      "learningRate": 0.045
+    },
+    "featureImportances": [
+      {
+        "feature": "distanceKm",
+        "label": "Route Distance (km)",
+        "importance": 0.3154
+      },
+      {
+        "feature": "signalCount",
+        "label": "Traffic Signals (#)",
+        "importance": 0.2979
+      },
+      {
+        "feature": "avgSpeedKmh",
+        "label": "Corridor Speed (km/h)",
+        "importance": 0.1436
+      },
+      {
+        "feature": "trafficDensity",
+        "label": "Congestion Index (0-1)",
+        "importance": 0.1412
+      },
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0.0605
+      },
+      {
+        "feature": "roadCondition",
+        "label": "Road Condition (0-2)",
+        "importance": 0.0274
+      },
+      {
+        "feature": "priorityWeight",
+        "label": "Priority Weight (1-4)",
+        "importance": 0.014
+      }
+    ]
+  },
+  {
+    "taskId": "accident",
+    "algorithm": "logistic_regression",
+    "displayName": "Logistic Regression (L2)",
+    "isChampion": true,
+    "taskType": "classification",
+    "accuracy": 0.7411,
+    "precision": 0.6738,
+    "recall": 0.5378,
+    "f1Score": 0.509,
+    "rocAuc": 0.6666,
+    "prAuc": 0.4,
+    "confusionMatrix": {
+      "labels": [
+        "No Accident",
+        "Accident Risk"
+      ],
+      "matrix": [
+        [
+          80,
+          2
+        ],
+        [
+          27,
+          3
+        ]
+      ]
+    },
+    "rocCurve": [
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.7
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.75
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.8
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.85
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 1
+      },
+      {
+        "x": 0.012,
+        "y": 0.033,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.012,
+        "y": 0,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.024,
+        "y": 0.1,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.024,
+        "y": 0.033,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.073,
+        "y": 0.133,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.134,
+        "y": 0.2,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.183,
+        "y": 0.333,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.256,
+        "y": 0.5,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.524,
+        "y": 0.733,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.671,
+        "y": 0.9,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.793,
+        "y": 1,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.988,
+        "y": 1,
+        "threshold": 0.1
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "threshold": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "threshold": 0.05
+      }
+    ],
+    "prCurve": [
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.65
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.7
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.75
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.8
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.85
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 1
+      },
+      {
+        "x": 0.033,
+        "y": 0.333,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.033,
+        "y": 0.5,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.1,
+        "y": 0.6,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.133,
+        "y": 0.4,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.2,
+        "y": 0.353,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.333,
+        "y": 0.4,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.5,
+        "y": 0.417,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.733,
+        "y": 0.338,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.9,
+        "y": 0.329,
+        "threshold": 0.2
+      },
+      {
+        "x": 1,
+        "y": 0.268,
+        "threshold": 0
+      },
+      {
+        "x": 1,
+        "y": 0.268,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 0.27,
+        "threshold": 0.1
+      },
+      {
+        "x": 1,
+        "y": 0.316,
+        "threshold": 0.15
+      }
+    ],
+    "cvMean": 0.7254,
+    "cvStd": 0.037,
+    "trainSamples": 448,
+    "testSamples": 112,
+    "trainingDurationMs": 28,
+    "trainedAt": "2026-12-02T13:25:01.343Z",
+    "hyperparameters": {
+      "learningRate": 0.08,
+      "regLambda": 0.01,
+      "epochs": 140
+    },
+    "featureImportances": [
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0.2495
+      },
+      {
+        "feature": "roadCondition",
+        "label": "Road Condition (0-2)",
+        "importance": 0.2352
+      },
+      {
+        "feature": "visibilityKm",
+        "label": "Visibility (km)",
+        "importance": 0.1975
+      },
+      {
+        "feature": "historicalAccidents",
+        "label": "Historical Incidents",
+        "importance": 0.1278
+      },
+      {
+        "feature": "trafficVolume",
+        "label": "Traffic Volume (veh/h)",
+        "importance": 0.0755
+      },
+      {
+        "feature": "hourOfDay",
+        "label": "Hour of Day (0-23)",
+        "importance": 0.059
+      },
+      {
+        "feature": "avgSpeedKmh",
+        "label": "Corridor Speed (km/h)",
+        "importance": 0.0555
+      }
+    ]
+  },
+  {
+    "taskId": "accident",
+    "algorithm": "random_forest",
+    "displayName": "Random Forest Risk Classifier",
+    "isChampion": false,
+    "taskType": "classification",
+    "accuracy": 0.7143,
+    "precision": 0.5346,
+    "recall": 0.5089,
+    "f1Score": 0.4704,
+    "rocAuc": 0.6197,
+    "prAuc": 0.4,
+    "confusionMatrix": {
+      "labels": [
+        "No Accident",
+        "Accident Risk"
+      ],
+      "matrix": [
+        [
+          78,
+          4
+        ],
+        [
+          28,
+          2
+        ]
+      ]
+    },
+    "rocCurve": [
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.75
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.8
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.85
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 1
+      },
+      {
+        "x": 0.012,
+        "y": 0,
+        "threshold": 0.7
+      },
+      {
+        "x": 0.024,
+        "y": 0.067,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.024,
+        "y": 0.033,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.024,
+        "y": 0.033,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.049,
+        "y": 0.067,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.061,
+        "y": 0.1,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.122,
+        "y": 0.233,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.195,
+        "y": 0.3,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.28,
+        "y": 0.433,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.378,
+        "y": 0.6,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.5,
+        "y": 0.7,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.671,
+        "y": 0.833,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.866,
+        "y": 0.9,
+        "threshold": 0.1
+      },
+      {
+        "x": 0.976,
+        "y": 0.967,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "threshold": 0
+      }
+    ],
+    "prCurve": [
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.7
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.75
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.8
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.85
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 1
+      },
+      {
+        "x": 0.033,
+        "y": 0.333,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.033,
+        "y": 0.333,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.067,
+        "y": 0.333,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.067,
+        "y": 0.5,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.1,
+        "y": 0.375,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.233,
+        "y": 0.412,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.3,
+        "y": 0.36,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.433,
+        "y": 0.361,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.6,
+        "y": 0.367,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.7,
+        "y": 0.339,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.833,
+        "y": 0.313,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.9,
+        "y": 0.276,
+        "threshold": 0.1
+      },
+      {
+        "x": 0.967,
+        "y": 0.266,
+        "threshold": 0.05
+      },
+      {
+        "x": 1,
+        "y": 0.268,
+        "threshold": 0
+      }
+    ],
+    "cvMean": 0.7411,
+    "cvStd": 0.0481,
+    "trainSamples": 448,
+    "testSamples": 112,
+    "trainingDurationMs": 103,
+    "trainedAt": "2026-12-02T13:25:01.315Z",
+    "hyperparameters": {
+      "nEstimators": 24,
+      "maxDepth": 6
+    },
+    "featureImportances": [
+      {
+        "feature": "visibilityKm",
+        "label": "Visibility (km)",
+        "importance": 0.2047
+      },
+      {
+        "feature": "trafficVolume",
+        "label": "Traffic Volume (veh/h)",
+        "importance": 0.1658
+      },
+      {
+        "feature": "avgSpeedKmh",
+        "label": "Corridor Speed (km/h)",
+        "importance": 0.1566
+      },
+      {
+        "feature": "historicalAccidents",
+        "label": "Historical Incidents",
+        "importance": 0.1504
+      },
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0.1225
+      },
+      {
+        "feature": "hourOfDay",
+        "label": "Hour of Day (0-23)",
+        "importance": 0.1199
+      },
+      {
+        "feature": "roadCondition",
+        "label": "Road Condition (0-2)",
+        "importance": 0.0801
+      }
+    ]
+  },
+  {
+    "taskId": "accident",
+    "algorithm": "xgboost",
+    "displayName": "XGBoost Risk Classifier",
+    "isChampion": false,
+    "taskType": "classification",
+    "accuracy": 0.7143,
+    "precision": 0.5577,
+    "recall": 0.5195,
+    "f1Score": 0.4929,
+    "rocAuc": 0.5418,
+    "prAuc": 0.4,
+    "confusionMatrix": {
+      "labels": [
+        "No Accident",
+        "Accident Risk"
+      ],
+      "matrix": [
+        [
+          77,
+          5
+        ],
+        [
+          27,
+          3
+        ]
+      ]
+    },
+    "rocCurve": [
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 1
+      },
+      {
+        "x": 0.012,
+        "y": 0,
+        "threshold": 0.85
+      },
+      {
+        "x": 0.037,
+        "y": 0,
+        "threshold": 0.7
+      },
+      {
+        "x": 0.037,
+        "y": 0,
+        "threshold": 0.75
+      },
+      {
+        "x": 0.037,
+        "y": 0,
+        "threshold": 0.8
+      },
+      {
+        "x": 0.049,
+        "y": 0.1,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.049,
+        "y": 0.067,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.049,
+        "y": 0.033,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.061,
+        "y": 0.1,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.11,
+        "y": 0.1,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.134,
+        "y": 0.167,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.207,
+        "y": 0.267,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.317,
+        "y": 0.367,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.439,
+        "y": 0.533,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.671,
+        "y": 0.7,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.756,
+        "y": 0.8,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.915,
+        "y": 0.933,
+        "threshold": 0.1
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "threshold": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "threshold": 0.05
+      }
+    ],
+    "prCurve": [
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.7
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.75
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.8
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "threshold": 0.85
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.9
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 0.95
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "threshold": 1
+      },
+      {
+        "x": 0.033,
+        "y": 0.2,
+        "threshold": 0.65
+      },
+      {
+        "x": 0.067,
+        "y": 0.333,
+        "threshold": 0.6
+      },
+      {
+        "x": 0.1,
+        "y": 0.25,
+        "threshold": 0.45
+      },
+      {
+        "x": 0.1,
+        "y": 0.375,
+        "threshold": 0.5
+      },
+      {
+        "x": 0.1,
+        "y": 0.429,
+        "threshold": 0.55
+      },
+      {
+        "x": 0.167,
+        "y": 0.313,
+        "threshold": 0.4
+      },
+      {
+        "x": 0.267,
+        "y": 0.32,
+        "threshold": 0.35
+      },
+      {
+        "x": 0.367,
+        "y": 0.297,
+        "threshold": 0.3
+      },
+      {
+        "x": 0.533,
+        "y": 0.308,
+        "threshold": 0.25
+      },
+      {
+        "x": 0.7,
+        "y": 0.276,
+        "threshold": 0.2
+      },
+      {
+        "x": 0.8,
+        "y": 0.279,
+        "threshold": 0.15
+      },
+      {
+        "x": 0.933,
+        "y": 0.272,
+        "threshold": 0.1
+      },
+      {
+        "x": 1,
+        "y": 0.268,
+        "threshold": 0
+      },
+      {
+        "x": 1,
+        "y": 0.268,
+        "threshold": 0.05
+      }
+    ],
+    "cvMean": 0.7254,
+    "cvStd": 0.0559,
+    "trainSamples": 448,
+    "testSamples": 112,
+    "trainingDurationMs": 235,
+    "trainedAt": "2026-12-02T13:25:01.212Z",
+    "hyperparameters": {
+      "nEstimators": 26,
+      "learningRate": 0.14,
+      "maxDepth": 4
+    },
+    "featureImportances": [
+      {
+        "feature": "visibilityKm",
+        "label": "Visibility (km)",
+        "importance": 0.2197
+      },
+      {
+        "feature": "trafficVolume",
+        "label": "Traffic Volume (veh/h)",
+        "importance": 0.1966
+      },
+      {
+        "feature": "avgSpeedKmh",
+        "label": "Corridor Speed (km/h)",
+        "importance": 0.1688
+      },
+      {
+        "feature": "weatherSeverity",
+        "label": "Weather Severity (0-3)",
+        "importance": 0.1451
+      },
+      {
+        "feature": "roadCondition",
+        "label": "Road Condition (0-2)",
+        "importance": 0.098
+      },
+      {
+        "feature": "historicalAccidents",
+        "label": "Historical Incidents",
+        "importance": 0.0949
+      },
+      {
+        "feature": "hourOfDay",
+        "label": "Hour of Day (0-23)",
+        "importance": 0.0768
+      }
+    ]
+  }
+]

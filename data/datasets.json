@@ -1,0 +1,975 @@
+[
+  {
+    "id": "ds_emergency_dispatch",
+    "name": "Urban EMS Dispatch & ETA Telemetry",
+    "taskId": "priority",
+    "description": "Clinical acuity vitals, distance, traffic density, signal counts, priority triage labels, and observed ambulance ETAs.",
+    "rowCount": 720,
+    "trainCount": 576,
+    "testCount": 144,
+    "splitRatio": 0.8,
+    "leakageCheckPassed": true,
+    "leakageNotes": "Stratified 80/20 split verified; zero duplicate dispatch IDs across train and holdout partitions; ETA excluded from priority features.",
+    "columns": [
+      "id",
+      "severityScore",
+      "heartRate",
+      "spo2",
+      "systolicBp",
+      "patientAge",
+      "distanceKm",
+      "trafficDensity",
+      "weatherSeverity",
+      "roadCondition",
+      "signalCount",
+      "hourOfDay",
+      "priority",
+      "etaMinutes"
+    ],
+    "uploadedAt": "2026-12-02T13:24:55.348Z",
+    "source": "built-in",
+    "sampleRows": [
+      {
+        "id": "DSP-1000",
+        "severityScore": 8.84,
+        "heartRate": 102,
+        "spo2": 88,
+        "systolicBp": 84,
+        "patientAge": 27,
+        "distanceKm": 15.41,
+        "trafficDensity": 0.775,
+        "weatherSeverity": 2,
+        "roadCondition": 1,
+        "signalCount": 25,
+        "hourOfDay": 20,
+        "priority": "Critical",
+        "etaMinutes": 48
+      },
+      {
+        "id": "DSP-1001",
+        "severityScore": 9.64,
+        "heartRate": 121,
+        "spo2": 86,
+        "systolicBp": 106,
+        "patientAge": 66,
+        "distanceKm": 10.71,
+        "trafficDensity": 0.191,
+        "weatherSeverity": 0,
+        "roadCondition": 0,
+        "signalCount": 28,
+        "hourOfDay": 22,
+        "priority": "Critical",
+        "etaMinutes": 21.87
+      },
+      {
+        "id": "DSP-1002",
+        "severityScore": 9.37,
+        "heartRate": 101,
+        "spo2": 86,
+        "systolicBp": 107,
+        "patientAge": 20,
+        "distanceKm": 3.49,
+        "trafficDensity": 0.419,
+        "weatherSeverity": 2,
+        "roadCondition": 1,
+        "signalCount": 8,
+        "hourOfDay": 12,
+        "priority": "Critical",
+        "etaMinutes": 10.27
+      },
+      {
+        "id": "DSP-1003",
+        "severityScore": 7.81,
+        "heartRate": 104,
+        "spo2": 86,
+        "systolicBp": 114,
+        "patientAge": 52,
+        "distanceKm": 8.14,
+        "trafficDensity": 0.242,
+        "weatherSeverity": 1,
+        "roadCondition": 1,
+        "signalCount": 14,
+        "hourOfDay": 14,
+        "priority": "Critical",
+        "etaMinutes": 17.76
+      },
+      {
+        "id": "DSP-1004",
+        "severityScore": 1.68,
+        "heartRate": 49,
+        "spo2": 95,
+        "systolicBp": 130,
+        "patientAge": 79,
+        "distanceKm": 1.85,
+        "trafficDensity": 0.662,
+        "weatherSeverity": 0,
+        "roadCondition": 1,
+        "signalCount": 4,
+        "hourOfDay": 7,
+        "priority": "Low",
+        "etaMinutes": 5.22
+      },
+      {
+        "id": "DSP-1005",
+        "severityScore": 9.88,
+        "heartRate": 121,
+        "spo2": 84,
+        "systolicBp": 97,
+        "patientAge": 20,
+        "distanceKm": 7.28,
+        "trafficDensity": 0.162,
+        "weatherSeverity": 0,
+        "roadCondition": 0,
+        "signalCount": 16,
+        "hourOfDay": 1,
+        "priority": "Critical",
+        "etaMinutes": 14.08
+      },
+      {
+        "id": "DSP-1006",
+        "severityScore": 5.03,
+        "heartRate": 79,
+        "spo2": 90,
+        "systolicBp": 141,
+        "patientAge": 34,
+        "distanceKm": 1.37,
+        "trafficDensity": 0.608,
+        "weatherSeverity": 1,
+        "roadCondition": 0,
+        "signalCount": 2,
+        "hourOfDay": 19,
+        "priority": "High",
+        "etaMinutes": 3.35
+      },
+      {
+        "id": "DSP-1007",
+        "severityScore": 1.53,
+        "heartRate": 80,
+        "spo2": 97,
+        "systolicBp": 145,
+        "patientAge": 33,
+        "distanceKm": 12.91,
+        "trafficDensity": 0.411,
+        "weatherSeverity": 0,
+        "roadCondition": 1,
+        "signalCount": 27,
+        "hourOfDay": 22,
+        "priority": "Low",
+        "etaMinutes": 30.47
+      }
+    ],
+    "correlations": [
+      {
+        "featureA": "severityScore",
+        "featureB": "severityScore",
+        "r": 1
+      },
+      {
+        "featureA": "severityScore",
+        "featureB": "heartRate",
+        "r": 0.837
+      },
+      {
+        "featureA": "severityScore",
+        "featureB": "spo2",
+        "r": -0.931
+      },
+      {
+        "featureA": "severityScore",
+        "featureB": "systolicBp",
+        "r": -0.677
+      },
+      {
+        "featureA": "severityScore",
+        "featureB": "distanceKm",
+        "r": 0.046
+      },
+      {
+        "featureA": "severityScore",
+        "featureB": "trafficDensity",
+        "r": 0.027
+      },
+      {
+        "featureA": "severityScore",
+        "featureB": "weatherSeverity",
+        "r": 0.022
+      },
+      {
+        "featureA": "severityScore",
+        "featureB": "signalCount",
+        "r": 0.049
+      },
+      {
+        "featureA": "severityScore",
+        "featureB": "etaMinutes",
+        "r": 0.048
+      },
+      {
+        "featureA": "heartRate",
+        "featureB": "heartRate",
+        "r": 1
+      },
+      {
+        "featureA": "heartRate",
+        "featureB": "spo2",
+        "r": -0.776
+      },
+      {
+        "featureA": "heartRate",
+        "featureB": "systolicBp",
+        "r": -0.559
+      },
+      {
+        "featureA": "heartRate",
+        "featureB": "distanceKm",
+        "r": 0.036
+      },
+      {
+        "featureA": "heartRate",
+        "featureB": "trafficDensity",
+        "r": 0.014
+      },
+      {
+        "featureA": "heartRate",
+        "featureB": "weatherSeverity",
+        "r": 0.038
+      },
+      {
+        "featureA": "heartRate",
+        "featureB": "signalCount",
+        "r": 0.029
+      },
+      {
+        "featureA": "heartRate",
+        "featureB": "etaMinutes",
+        "r": 0.034
+      },
+      {
+        "featureA": "spo2",
+        "featureB": "spo2",
+        "r": 1
+      },
+      {
+        "featureA": "spo2",
+        "featureB": "systolicBp",
+        "r": 0.623
+      },
+      {
+        "featureA": "spo2",
+        "featureB": "distanceKm",
+        "r": -0.034
+      },
+      {
+        "featureA": "spo2",
+        "featureB": "trafficDensity",
+        "r": -0.046
+      },
+      {
+        "featureA": "spo2",
+        "featureB": "weatherSeverity",
+        "r": -0.025
+      },
+      {
+        "featureA": "spo2",
+        "featureB": "signalCount",
+        "r": -0.034
+      },
+      {
+        "featureA": "spo2",
+        "featureB": "etaMinutes",
+        "r": -0.042
+      },
+      {
+        "featureA": "systolicBp",
+        "featureB": "systolicBp",
+        "r": 1
+      },
+      {
+        "featureA": "systolicBp",
+        "featureB": "distanceKm",
+        "r": 0.011
+      },
+      {
+        "featureA": "systolicBp",
+        "featureB": "trafficDensity",
+        "r": 0.022
+      },
+      {
+        "featureA": "systolicBp",
+        "featureB": "weatherSeverity",
+        "r": -0.008
+      },
+      {
+        "featureA": "systolicBp",
+        "featureB": "signalCount",
+        "r": 0.011
+      },
+      {
+        "featureA": "systolicBp",
+        "featureB": "etaMinutes",
+        "r": 0.026
+      },
+      {
+        "featureA": "distanceKm",
+        "featureB": "distanceKm",
+        "r": 1
+      },
+      {
+        "featureA": "distanceKm",
+        "featureB": "trafficDensity",
+        "r": 0.032
+      },
+      {
+        "featureA": "distanceKm",
+        "featureB": "weatherSeverity",
+        "r": -0.001
+      },
+      {
+        "featureA": "distanceKm",
+        "featureB": "signalCount",
+        "r": 0.946
+      },
+      {
+        "featureA": "distanceKm",
+        "featureB": "etaMinutes",
+        "r": 0.91
+      },
+      {
+        "featureA": "trafficDensity",
+        "featureB": "trafficDensity",
+        "r": 1
+      },
+      {
+        "featureA": "trafficDensity",
+        "featureB": "weatherSeverity",
+        "r": 0.287
+      },
+      {
+        "featureA": "trafficDensity",
+        "featureB": "signalCount",
+        "r": 0.035
+      },
+      {
+        "featureA": "trafficDensity",
+        "featureB": "etaMinutes",
+        "r": 0.369
+      },
+      {
+        "featureA": "weatherSeverity",
+        "featureB": "weatherSeverity",
+        "r": 1
+      },
+      {
+        "featureA": "weatherSeverity",
+        "featureB": "signalCount",
+        "r": -0.01
+      },
+      {
+        "featureA": "weatherSeverity",
+        "featureB": "etaMinutes",
+        "r": 0.189
+      },
+      {
+        "featureA": "signalCount",
+        "featureB": "signalCount",
+        "r": 1
+      },
+      {
+        "featureA": "signalCount",
+        "featureB": "etaMinutes",
+        "r": 0.888
+      },
+      {
+        "featureA": "etaMinutes",
+        "featureB": "etaMinutes",
+        "r": 1
+      }
+    ]
+  },
+  {
+    "id": "ds_traffic_timeseries",
+    "name": "Corridor Traffic Time-Series (5–60m)",
+    "taskId": "congestion",
+    "description": "Chronological multi-segment vehicle density, speed, weather, incident flags, and lagged congestion sequences.",
+    "rowCount": 640,
+    "trainCount": 512,
+    "testCount": 128,
+    "splitRatio": 0.8,
+    "leakageCheckPassed": true,
+    "leakageNotes": "Strict chronological split (first 80% train, final 20% future test window) preventing temporal look-ahead leakage.",
+    "columns": [
+      "id",
+      "segmentId",
+      "hourOfDay",
+      "dayOfWeek",
+      "vehicleDensity",
+      "avgSpeedKmh",
+      "weatherSeverity",
+      "incidentNearby",
+      "lagCongestion1",
+      "lagCongestion2",
+      "congestionIndex",
+      "congestionClass",
+      "futureIndex5m",
+      "futureIndex15m",
+      "futureIndex30m",
+      "futureIndex60m"
+    ],
+    "uploadedAt": "2026-12-02T13:24:55.348Z",
+    "source": "built-in",
+    "sampleRows": [
+      {
+        "id": "TRF-2000",
+        "segmentId": "S1",
+        "hourOfDay": 0,
+        "dayOfWeek": 0,
+        "vehicleDensity": 0.408,
+        "avgSpeedKmh": 34.3,
+        "weatherSeverity": 1,
+        "incidentNearby": 0,
+        "lagCongestion1": 0.42,
+        "lagCongestion2": 0.42,
+        "congestionIndex": 0.349,
+        "congestionClass": "Moderate",
+        "futureIndex5m": 0.335,
+        "futureIndex15m": 0.286,
+        "futureIndex30m": 0.2,
+        "futureIndex60m": 0.373
+      },
+      {
+        "id": "TRF-2001",
+        "segmentId": "S2",
+        "hourOfDay": 0,
+        "dayOfWeek": 0,
+        "vehicleDensity": 0.351,
+        "avgSpeedKmh": 45.4,
+        "weatherSeverity": 0,
+        "incidentNearby": 0,
+        "lagCongestion1": 0.56,
+        "lagCongestion2": 0.56,
+        "congestionIndex": 0.269,
+        "congestionClass": "Low",
+        "futureIndex5m": 0.303,
+        "futureIndex15m": 0.226,
+        "futureIndex30m": 0.131,
+        "futureIndex60m": 0.306
+      },
+      {
+        "id": "TRF-2002",
+        "segmentId": "S3",
+        "hourOfDay": 0,
+        "dayOfWeek": 0,
+        "vehicleDensity": 0.452,
+        "avgSpeedKmh": 39.6,
+        "weatherSeverity": 0,
+        "incidentNearby": 0,
+        "lagCongestion1": 0.61,
+        "lagCongestion2": 0.61,
+        "congestionIndex": 0.357,
+        "congestionClass": "Moderate",
+        "futureIndex5m": 0.363,
+        "futureIndex15m": 0.256,
+        "futureIndex30m": 0.261,
+        "futureIndex60m": 0.359
+      },
+      {
+        "id": "TRF-2003",
+        "segmentId": "S4",
+        "hourOfDay": 0,
+        "dayOfWeek": 0,
+        "vehicleDensity": 0.322,
+        "avgSpeedKmh": 41.3,
+        "weatherSeverity": 0,
+        "incidentNearby": 0,
+        "lagCongestion1": 0.48,
+        "lagCongestion2": 0.48,
+        "congestionIndex": 0.249,
+        "congestionClass": "Low",
+        "futureIndex5m": 0.278,
+        "futureIndex15m": 0.189,
+        "futureIndex30m": 0.177,
+        "futureIndex60m": 0.302
+      },
+      {
+        "id": "TRF-2004",
+        "segmentId": "S5",
+        "hourOfDay": 0,
+        "dayOfWeek": 0,
+        "vehicleDensity": 0.423,
+        "avgSpeedKmh": 41.9,
+        "weatherSeverity": 0,
+        "incidentNearby": 0,
+        "lagCongestion1": 0.72,
+        "lagCongestion2": 0.72,
+        "congestionIndex": 0.339,
+        "congestionClass": "Moderate",
+        "futureIndex5m": 0.353,
+        "futureIndex15m": 0.249,
+        "futureIndex30m": 0.195,
+        "futureIndex60m": 0.369
+      },
+      {
+        "id": "TRF-2005",
+        "segmentId": "S6",
+        "hourOfDay": 0,
+        "dayOfWeek": 0,
+        "vehicleDensity": 0.493,
+        "avgSpeedKmh": 38.5,
+        "weatherSeverity": 0,
+        "incidentNearby": 0,
+        "lagCongestion1": 0.65,
+        "lagCongestion2": 0.65,
+        "congestionIndex": 0.385,
+        "congestionClass": "Moderate",
+        "futureIndex5m": 0.383,
+        "futureIndex15m": 0.256,
+        "futureIndex30m": 0.271,
+        "futureIndex60m": 0.399
+      },
+      {
+        "id": "TRF-2006",
+        "segmentId": "S7",
+        "hourOfDay": 0,
+        "dayOfWeek": 0,
+        "vehicleDensity": 0.597,
+        "avgSpeedKmh": 33.2,
+        "weatherSeverity": 0,
+        "incidentNearby": 1,
+        "lagCongestion1": 0.58,
+        "lagCongestion2": 0.58,
+        "congestionIndex": 0.584,
+        "congestionClass": "High",
+        "futureIndex5m": 0.61,
+        "futureIndex15m": 0.465,
+        "futureIndex30m": 0.406,
+        "futureIndex60m": 0.463
+      },
+      {
+        "id": "TRF-2007",
+        "segmentId": "S8",
+        "hourOfDay": 0,
+        "dayOfWeek": 0,
+        "vehicleDensity": 0.465,
+        "avgSpeedKmh": 42.7,
+        "weatherSeverity": 0,
+        "incidentNearby": 0,
+        "lagCongestion1": 0.76,
+        "lagCongestion2": 0.76,
+        "congestionIndex": 0.338,
+        "congestionClass": "Moderate",
+        "futureIndex5m": 0.342,
+        "futureIndex15m": 0.236,
+        "futureIndex30m": 0.178,
+        "futureIndex60m": 0.45
+      }
+    ],
+    "correlations": [
+      {
+        "featureA": "hourOfDay",
+        "featureB": "hourOfDay",
+        "r": 1
+      },
+      {
+        "featureA": "hourOfDay",
+        "featureB": "vehicleDensity",
+        "r": 0.287
+      },
+      {
+        "featureA": "hourOfDay",
+        "featureB": "avgSpeedKmh",
+        "r": -0.215
+      },
+      {
+        "featureA": "hourOfDay",
+        "featureB": "weatherSeverity",
+        "r": 0.024
+      },
+      {
+        "featureA": "hourOfDay",
+        "featureB": "incidentNearby",
+        "r": 0.001
+      },
+      {
+        "featureA": "hourOfDay",
+        "featureB": "lagCongestion1",
+        "r": 0.253
+      },
+      {
+        "featureA": "hourOfDay",
+        "featureB": "congestionIndex",
+        "r": 0.243
+      },
+      {
+        "featureA": "vehicleDensity",
+        "featureB": "vehicleDensity",
+        "r": 1
+      },
+      {
+        "featureA": "vehicleDensity",
+        "featureB": "avgSpeedKmh",
+        "r": -0.787
+      },
+      {
+        "featureA": "vehicleDensity",
+        "featureB": "weatherSeverity",
+        "r": 0.282
+      },
+      {
+        "featureA": "vehicleDensity",
+        "featureB": "incidentNearby",
+        "r": 0.339
+      },
+      {
+        "featureA": "vehicleDensity",
+        "featureB": "lagCongestion1",
+        "r": 0.587
+      },
+      {
+        "featureA": "vehicleDensity",
+        "featureB": "congestionIndex",
+        "r": 0.941
+      },
+      {
+        "featureA": "avgSpeedKmh",
+        "featureB": "avgSpeedKmh",
+        "r": 1
+      },
+      {
+        "featureA": "avgSpeedKmh",
+        "featureB": "weatherSeverity",
+        "r": -0.414
+      },
+      {
+        "featureA": "avgSpeedKmh",
+        "featureB": "incidentNearby",
+        "r": -0.445
+      },
+      {
+        "featureA": "avgSpeedKmh",
+        "featureB": "lagCongestion1",
+        "r": -0.392
+      },
+      {
+        "featureA": "avgSpeedKmh",
+        "featureB": "congestionIndex",
+        "r": -0.842
+      },
+      {
+        "featureA": "weatherSeverity",
+        "featureB": "weatherSeverity",
+        "r": 1
+      },
+      {
+        "featureA": "weatherSeverity",
+        "featureB": "incidentNearby",
+        "r": 0.067
+      },
+      {
+        "featureA": "weatherSeverity",
+        "featureB": "lagCongestion1",
+        "r": 0.009
+      },
+      {
+        "featureA": "weatherSeverity",
+        "featureB": "congestionIndex",
+        "r": 0.479
+      },
+      {
+        "featureA": "incidentNearby",
+        "featureB": "incidentNearby",
+        "r": 1
+      },
+      {
+        "featureA": "incidentNearby",
+        "featureB": "lagCongestion1",
+        "r": -0.011
+      },
+      {
+        "featureA": "incidentNearby",
+        "featureB": "congestionIndex",
+        "r": 0.526
+      },
+      {
+        "featureA": "lagCongestion1",
+        "featureB": "lagCongestion1",
+        "r": 1
+      },
+      {
+        "featureA": "lagCongestion1",
+        "featureB": "congestionIndex",
+        "r": 0.465
+      },
+      {
+        "featureA": "congestionIndex",
+        "featureB": "congestionIndex",
+        "r": 1
+      }
+    ]
+  },
+  {
+    "id": "ds_road_accidents",
+    "name": "Road Segment Accident Risk Records",
+    "taskId": "accident",
+    "description": "Segment-level traffic volume, visibility, road condition, weather severity, and historical incident occurrence logs.",
+    "rowCount": 560,
+    "trainCount": 448,
+    "testCount": 112,
+    "splitRatio": 0.8,
+    "leakageCheckPassed": true,
+    "leakageNotes": "80/20 stratified holdout verified; target accidentOccurred excluded from risk-factor scalers.",
+    "columns": [
+      "id",
+      "segmentId",
+      "trafficVolume",
+      "weatherSeverity",
+      "roadCondition",
+      "hourOfDay",
+      "historicalAccidents",
+      "avgSpeedKmh",
+      "visibilityKm",
+      "accidentOccurred"
+    ],
+    "uploadedAt": "2026-12-02T13:24:55.348Z",
+    "source": "built-in",
+    "sampleRows": [
+      {
+        "id": "ACC-3000",
+        "segmentId": "S1",
+        "trafficVolume": 326,
+        "weatherSeverity": 1,
+        "roadCondition": 0,
+        "hourOfDay": 4,
+        "historicalAccidents": 4,
+        "avgSpeedKmh": 44,
+        "visibilityKm": 5.9,
+        "accidentOccurred": 0
+      },
+      {
+        "id": "ACC-3001",
+        "segmentId": "S2",
+        "trafficVolume": 563,
+        "weatherSeverity": 1,
+        "roadCondition": 0,
+        "hourOfDay": 18,
+        "historicalAccidents": 7,
+        "avgSpeedKmh": 44.4,
+        "visibilityKm": 7.8,
+        "accidentOccurred": 0
+      },
+      {
+        "id": "ACC-3002",
+        "segmentId": "S3",
+        "trafficVolume": 838,
+        "weatherSeverity": 1,
+        "roadCondition": 1,
+        "hourOfDay": 13,
+        "historicalAccidents": 9,
+        "avgSpeedKmh": 30.8,
+        "visibilityKm": 7.4,
+        "accidentOccurred": 0
+      },
+      {
+        "id": "ACC-3003",
+        "segmentId": "S4",
+        "trafficVolume": 506,
+        "weatherSeverity": 1,
+        "roadCondition": 0,
+        "hourOfDay": 6,
+        "historicalAccidents": 3,
+        "avgSpeedKmh": 43.6,
+        "visibilityKm": 7.1,
+        "accidentOccurred": 0
+      },
+      {
+        "id": "ACC-3004",
+        "segmentId": "S5",
+        "trafficVolume": 496,
+        "weatherSeverity": 1,
+        "roadCondition": 1,
+        "hourOfDay": 23,
+        "historicalAccidents": 14,
+        "avgSpeedKmh": 47.9,
+        "visibilityKm": 4.8,
+        "accidentOccurred": 1
+      },
+      {
+        "id": "ACC-3005",
+        "segmentId": "S6",
+        "trafficVolume": 888,
+        "weatherSeverity": 1,
+        "roadCondition": 0,
+        "hourOfDay": 2,
+        "historicalAccidents": 5,
+        "avgSpeedKmh": 27.8,
+        "visibilityKm": 4.7,
+        "accidentOccurred": 0
+      },
+      {
+        "id": "ACC-3006",
+        "segmentId": "S7",
+        "trafficVolume": 703,
+        "weatherSeverity": 1,
+        "roadCondition": 0,
+        "hourOfDay": 4,
+        "historicalAccidents": 11,
+        "avgSpeedKmh": 39.8,
+        "visibilityKm": 5.6,
+        "accidentOccurred": 0
+      },
+      {
+        "id": "ACC-3007",
+        "segmentId": "S8",
+        "trafficVolume": 905,
+        "weatherSeverity": 0,
+        "roadCondition": 1,
+        "hourOfDay": 16,
+        "historicalAccidents": 16,
+        "avgSpeedKmh": 43.1,
+        "visibilityKm": 9.4,
+        "accidentOccurred": 0
+      }
+    ],
+    "correlations": [
+      {
+        "featureA": "trafficVolume",
+        "featureB": "trafficVolume",
+        "r": 1
+      },
+      {
+        "featureA": "trafficVolume",
+        "featureB": "weatherSeverity",
+        "r": -0.001
+      },
+      {
+        "featureA": "trafficVolume",
+        "featureB": "roadCondition",
+        "r": 0.166
+      },
+      {
+        "featureA": "trafficVolume",
+        "featureB": "historicalAccidents",
+        "r": 0.391
+      },
+      {
+        "featureA": "trafficVolume",
+        "featureB": "avgSpeedKmh",
+        "r": -0.462
+      },
+      {
+        "featureA": "trafficVolume",
+        "featureB": "visibilityKm",
+        "r": 0
+      },
+      {
+        "featureA": "trafficVolume",
+        "featureB": "accidentOccurred",
+        "r": 0.119
+      },
+      {
+        "featureA": "weatherSeverity",
+        "featureB": "weatherSeverity",
+        "r": 1
+      },
+      {
+        "featureA": "weatherSeverity",
+        "featureB": "roadCondition",
+        "r": -0.051
+      },
+      {
+        "featureA": "weatherSeverity",
+        "featureB": "historicalAccidents",
+        "r": -0.025
+      },
+      {
+        "featureA": "weatherSeverity",
+        "featureB": "avgSpeedKmh",
+        "r": -0.021
+      },
+      {
+        "featureA": "weatherSeverity",
+        "featureB": "visibilityKm",
+        "r": -0.834
+      },
+      {
+        "featureA": "weatherSeverity",
+        "featureB": "accidentOccurred",
+        "r": 0.224
+      },
+      {
+        "featureA": "roadCondition",
+        "featureB": "roadCondition",
+        "r": 1
+      },
+      {
+        "featureA": "roadCondition",
+        "featureB": "historicalAccidents",
+        "r": 0.499
+      },
+      {
+        "featureA": "roadCondition",
+        "featureB": "avgSpeedKmh",
+        "r": -0.222
+      },
+      {
+        "featureA": "roadCondition",
+        "featureB": "visibilityKm",
+        "r": 0.002
+      },
+      {
+        "featureA": "roadCondition",
+        "featureB": "accidentOccurred",
+        "r": 0.171
+      },
+      {
+        "featureA": "historicalAccidents",
+        "featureB": "historicalAccidents",
+        "r": 1
+      },
+      {
+        "featureA": "historicalAccidents",
+        "featureB": "avgSpeedKmh",
+        "r": -0.147
+      },
+      {
+        "featureA": "historicalAccidents",
+        "featureB": "visibilityKm",
+        "r": 0.054
+      },
+      {
+        "featureA": "historicalAccidents",
+        "featureB": "accidentOccurred",
+        "r": 0.137
+      },
+      {
+        "featureA": "avgSpeedKmh",
+        "featureB": "avgSpeedKmh",
+        "r": 1
+      },
+      {
+        "featureA": "avgSpeedKmh",
+        "featureB": "visibilityKm",
+        "r": 0.079
+      },
+      {
+        "featureA": "avgSpeedKmh",
+        "featureB": "accidentOccurred",
+        "r": -0.087
+      },
+      {
+        "featureA": "visibilityKm",
+        "featureB": "visibilityKm",
+        "r": 1
+      },
+      {
+        "featureA": "visibilityKm",
+        "featureB": "accidentOccurred",
+        "r": -0.198
+      },
+      {
+        "featureA": "accidentOccurred",
+        "featureB": "accidentOccurred",
+        "r": 1
+      }
+    ]
+  }
+]
